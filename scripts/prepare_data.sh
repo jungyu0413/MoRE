@@ -1,10 +1,10 @@
 #!/bin/bash
 # MoRE: Build the preprocessed prompt/answer datasets from raw ETH/UCY files
-# Usage: bash scripts/prepare_dataset.sh <config> [dataset...]
+# Usage: bash scripts/prepare_data.sh <config> [dataset...]
 #
 # Example:
-#   bash scripts/prepare_dataset.sh configs/default.json
-#   bash scripts/prepare_dataset.sh configs/default.json eth hotel univ zara1 zara2
+#   bash scripts/prepare_data.sh configs/default.json
+#   bash scripts/prepare_data.sh configs/default.json eth hotel univ zara1 zara2
 #
 # When no dataset is given, dataset_name from the config file is used.
 # Writes <dataset_path>/preprocessed/*.json for the train, val and test splits.

@@ -19,7 +19,7 @@
 </p>
 
 <div align="center">
-  <br><img src="img/more-qualitative.jpg" width="100%">
+  <br><img src="assets/more-qualitative.jpg" width="100%">
   <br><em>Prediction examples on ETH-UCY. "Multimodal" shows 20 samples, and "Best" shows the closest sample. (a) Numerical baselines and (b) LMTraj exhibit different spatial patterns. (c) MoRE refines the language-based predictions using numerical feedback.</em>
 </div>
 
@@ -48,7 +48,7 @@ increasing measured inference memory or latency.
 ## 🧭 Method
 
 <div align="center">
-  <img src="img/more-pipeline.png" width="100%">
+  <img src="assets/more-pipeline.png" width="100%">
   <br><em>MoRE training pipeline. A frozen base policy ranks training samples by predictive entropy. Numerical expert predictions for the selected subset are cached once. Decoded policy samples receive expert-consensus and ground-truth rewards for PPO refinement, interleaved with supervised learning. Only the refined forecasting policy is needed at inference.</em>
 </div>
 
@@ -98,7 +98,7 @@ datasets/
 Then build the prompt/answer files the model trains on:
 
 ```bash
-bash scripts/prepare_dataset.sh configs/default.json eth hotel univ zara1 zara2
+bash scripts/prepare_data.sh configs/default.json eth hotel univ zara1 zara2
 ```
 
 **Expert models (training only).** Clone the five expert repositories into `./workspace` and download their
@@ -192,9 +192,10 @@ MoRE/
 │   ├── data/                  # prompt conversion, preprocessing, homography, post-processing, collator
 │   └── utils/                 # config, dataloader, expert wrappers, helpers
 ├── configs/default.json       # all hyperparameters
-├── scripts/                   # prepare_dataset / prepare_experts / train / evaluate
+├── scripts/                   # prepare_data → prepare_experts → train → evaluate
 ├── workspace/README.md        # expert repositories and checkpoint paths
 ├── weights/README.md          # evaluation weights layout
+├── assets/                    # README figures
 └── docs/                      # project page and INFERENCE.md
 ```
 
