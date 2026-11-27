@@ -1,4 +1,4 @@
-<h2 align="center">Revisiting Numerical Forecasting Models for<br>Language-Based Trajectory Prediction</h2>
+<h2 align="center">Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction</h2>
 
 <p align="center">
   <a href="https://jungyu0413.github.io/"><strong>JunGyu Lee</strong></a><sup>1</sup>
