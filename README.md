@@ -8,12 +8,13 @@
   <a href="https://scholar.google.co.kr/citations?user=Ei00xroAAAAJ&hl=ko"><strong>Hae-Gon Jeon</strong></a><sup>1</sup>
   <br>
   <sup>1</sup>Yonsei University &nbsp;&nbsp; <sup>2</sup>DGIST
+  <br>
+  arXiv preprint · 2026
 </p>
 
 <p align="center">
   <a href="https://jungyu0413.github.io/MoRE/"><strong><code>Project Page</code></strong></a>
   <a href="https://arxiv.org/abs/2610.07954"><strong><code>arXiv</code></strong></a>
-  <a href="https://github.com/jungyu0413/MoRE"><strong><code>Source Code</code></strong></a>
   <a href="#-citation"><strong><code>Citation</code></strong></a>
 </p>
 
@@ -221,7 +222,7 @@ If you find this code useful, please cite our paper:
 This code is released under the [CC BY-NC 4.0](LICENSE) license, matching
 [LMTrajectory](https://github.com/InhwanBae/LMTrajectory), from which parts of this code are borrowed.
 
-## 🙏 Acknowledgement
+## 🙏 Acknowledgements
 
 Parts of our code are borrowed from [LMTrajectory](https://github.com/InhwanBae/LMTrajectory),
 [GP-Graph](https://github.com/InhwanBae/GPGraph), [DMRGCN](https://github.com/InhwanBae/DMRGCN),
