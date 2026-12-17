@@ -9,7 +9,7 @@
   <br>
   <sup>1</sup>Yonsei University &nbsp;&nbsp; <sup>2</sup>DGIST
   <br>
-  arXiv preprint · 2026
+  ICLR 2027
 </p>
 
 <p align="center">
@@ -208,11 +208,11 @@ MoRE/
 If you find this code useful, please cite our paper:
 
 ```bibtex
-@article{lee2026more,
-  title   = {Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction},
-  author  = {Lee, JunGyu and Bae, Inhwan and Jeon, Hae-Gon},
-  journal = {arXiv preprint arXiv:2610.07954},
-  year    = {2026}
+@inproceedings{lee2027more,
+  title     = {Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction},
+  author    = {Lee, JunGyu and Bae, Inhwan and Jeon, Hae-Gon},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
 
